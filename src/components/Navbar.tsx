@@ -27,8 +27,11 @@ export function Navbar() {
         {/* Desktop */}
         <div className="hidden md:flex items-center gap-6">
           <Link to="/" className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium">Início</Link>
+          <a href="/#instrutora" className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium">Instrutora</a>
           <a href="/#planos" className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium">Planos</a>
-          <a href="/#sobre" className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium">Sobre</a>
+          <a href="/#depoimentos" className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium">Depoimentos</a>
+          <a href="/#faq" className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium">FAQ</a>
+          <a href="/#contato" className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium">Contato</a>
           {user ? (
             <>
               <Link to={isAdmin ? '/admin' : '/dashboard'}>
