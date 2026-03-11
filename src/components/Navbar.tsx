@@ -29,6 +29,7 @@ export function Navbar() {
           <Link
             to="/"
             className="text-secondary-foreground/80 hover:text-primary transition-colors text-sm font-medium"
+            onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           >
             Início
           </Link>
@@ -117,7 +118,10 @@ export function Navbar() {
           <Link
             to="/"
             className="block text-secondary-foreground/80 py-2"
-            onClick={() => setMobileOpen(false)}
+            onClick={() => {
+              setMobileOpen(false);
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
           >
             Início
           </Link>

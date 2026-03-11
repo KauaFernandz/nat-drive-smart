@@ -3,7 +3,7 @@ import { User, Session } from "@supabase/supabase-js";
 import { supabase } from "@/integrations/supabase/client";
 import { AuthContext } from "./auth-context";
 
-const ADMIN_EMAILS = ["natalia@natcnh.com"];
+const ADMIN_EMAILS = ["natalia@natcnh.com", "muitodoido123@gmail.com"];
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
